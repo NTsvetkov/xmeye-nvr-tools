@@ -2,6 +2,20 @@
 
 Changes are listed newest first. Earlier entries summarize the published GitHub release notes.
 
+## [1.3.0] - 2026-12-16
+
+### Added
+- Upstream DVRIP protocol documentation, reference client library, diagnostic tools, offline tests, and GitHub Actions checks.
+- Refreshed Windows x64 portable package built from this release's source.
+
+### Changed
+- The combined project is now licensed under AGPL-3.0, matching upstream. Updated Bulgarian documentation and portable-package notices.
+
+### Validation
+- All 34 offline tests passed after upstream synchronization.
+- The user confirmed GUI search and display after synchronization.
+- Live download, repair, full/fast conversion, and clean-machine operation have not been revalidated for this release.
+
 ## [1.2.1] - 2026-11-14
 
 ### Fixed
@@ -40,3 +54,5 @@ Changes are listed newest first. Earlier entries summarize the published GitHub 
 [1.2.1]: https://github.com/NTsvetkov/xmeye-nvr-tools/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/NTsvetkov/xmeye-nvr-tools/releases/tag/v1.2.0
 [1.1.0]: https://github.com/NTsvetkov/xmeye-nvr-tools/releases/tag/v1.1.0
+
+[1.3.0]: https://github.com/NTsvetkov/xmeye-nvr-tools/compare/v1.2.1...v1.3.0
