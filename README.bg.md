@@ -66,5 +66,5 @@ python scripts\nvr_gui.py
 Подробности: [ръководство за GUI на български](docs/GUI_GUIDE.bg.md)
 или [на английски](docs/GUI_GUIDE.md).
 Създаване на Windows пакет: [build инструкции](packaging/windows/README.md).
-Изходният код е под MIT лиценз; компонентите в portable пакета имат собствени
+Изходният код е под AGPL-3.0 лиценз (виж LICENSE); компонентите в portable пакета имат собствени
 лицензи, описани в **THIRD_PARTY.md** и папката **licenses**.

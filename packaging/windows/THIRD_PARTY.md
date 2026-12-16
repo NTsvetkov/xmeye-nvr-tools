@@ -1,6 +1,6 @@
 # Third-party components
 
-The application source is MIT licensed; see LICENSE. The portable ZIP also
+The application source is licensed under AGPL-3.0; see LICENSE. The portable ZIP also
 contains separate third-party programs and libraries under their own licenses.
 Their license texts are in licenses/ and the exact versions and executable
 SHA-256 hashes are in BUILD.json.
