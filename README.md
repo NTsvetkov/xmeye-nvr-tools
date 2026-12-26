@@ -28,13 +28,27 @@ login/hash details, known firmware limitations) live in
 [ha-xmeye-nvr's `PROTOCOL_NOTES.md`](https://github.com/Noneawe/ha-xmeye-nvr/blob/main/PROTOCOL_NOTES.md)
 rather than being duplicated here.
 
+## The xvr-eye client family
+
+The same protocol work powers ready-made viewer apps for several platforms.
+They are read-only clients for XMEye/DVRIP recorders (AGPL-3.0):
+
+| Platform | App | Download |
+|---|---|---|
+| Android phone / tablet | [**xvr-eye**](https://github.com/Noneawe/xvr-eye) | [Releases](https://github.com/Noneawe/xvr-eye/releases) (APK) |
+| Android TV / Google TV (remote control) | [**xvr-eye-tv**](https://github.com/Noneawe/xvr-eye-tv) | [Releases](https://github.com/Noneawe/xvr-eye-tv/releases) (APK) |
+| Linux and Windows 10/11 desktop (Qt 6) | [**xvr-eye-desktop**](https://github.com/Noneawe/xvr-eye-desktop) · [website](https://noneawe.github.io/xvr-eye-desktop/) | [Releases](https://github.com/Noneawe/xvr-eye-desktop/releases) |
+| Home Assistant | [**ha-xmeye-nvr**](https://github.com/Noneawe/ha-xmeye-nvr) | HACS custom repository |
+
+The upstream repository covers the command-line and protocol side: the reference client, the
+protocol documentation and the PCAP/probe tools that the apps were checked against.
+
 ## What's new
 
 - **Protocol documentation** in [`docs/`](docs/README.md): playback and seek, the per-minute day map, main/sub streams, live media and audio, thumbnails,
   configuration reads and writes, accounts and rights, device status and clock.
 - **Reference client** [`xmeye_dvrip.py`](xmeye_dvrip.py) with 27 offline tests, read-only integration tests and CI.
 - **Protocol tools** in [`tools/`](tools/README.md): PCAP analyser, config dump and diff, and eleven live probes (playback, seek, pause, speed, multi-channel).
-- **Android viewer** (private project) built on the same findings: day timeline, multi-camera playback, seek and speed, thumbnails, 15 languages.
 
 ## Repository layout
 
